@@ -1,4 +1,26 @@
+# berbernomadtrekking.com — indexation ouverte à tous les moteurs de recherche.
+# Google (Search Console validée), Bing (Webmaster Tools validé ; Yahoo et DuckDuckGo
+# s'appuient en grande partie sur l'index Bing), Yandex, Baidu, Qwant, Ecosia, Brave.
+# À recopier à la racine OVH à chaque publication, avec index.html et sitemap.xml.
 User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /assets/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Baiduspider
 Allow: /
 
 Sitemap: https://berbernomadtrekking.com/sitemap.xml

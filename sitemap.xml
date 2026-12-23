@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- À recopier à la racine OVH à chaque publication, puis resoumettre dans Google Search Console et Bing Webmaster Tools (Yahoo utilise Bing). Site multipage en une page (#/destinations…) : les fragments # ne sont pas des URL indexables séparées, l'accueil et les pages dédiées par destination (/destinations/… et /en/destinations/…) figurent ici, avec variantes de langue et photos pour Google/Bing Images. Déposer aussi les dossiers destinations/ et en/ à la racine OVH. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://berbernomadtrekking.com/</loc>
     <lastmod>2026-12-23</lastmod>
@@ -13,5 +15,331 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://berbernomadtrekking.com/?lang=it"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://berbernomadtrekking.com/?lang=ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/"/>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/hero-dades.jpg</image:loc>
+      <image:title>Gorges du Dadès et Doigts de Singe, Tamellalt, Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/dunes-sahara.jpg</image:loc>
+      <image:title>Dunes du désert de Merzouga, Erg Chebbi, Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/tafsut-terrasse-panoramique.jpg</image:loc>
+      <image:title>Terrasse panoramique de Tafsut Guesthouse, vallée du Dadès</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/vallee-dades.jpg</image:loc>
+      <image:title>Vallée du Dadès (Dades Valley), sud-est du Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/galerie-the-doigts-de-singe.jpg</image:loc>
+      <image:title>Thé berbère face aux Doigts de Singe (Monkey Fingers Morocco)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/todra.jpg</image:loc>
+      <image:title>Gorges du Todra (Todgha Gorges) près de Tinghir, Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/bivouac-desert.jpg</image:loc>
+      <image:title>Bivouac dans le désert du Sahara au Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/ait-ben-haddou.jpg</image:loc>
+      <image:title>Ksar d'Aït Benhaddou, UNESCO, sud du Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/vallee-roses.jpg</image:loc>
+      <image:title>Vallée des Roses (Rose Valley), Kelaat M'Gouna, Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/ouarzazate.jpg</image:loc>
+      <image:title>Ouarzazate, porte du désert du sud marocain</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/marrakech.jpg</image:loc>
+      <image:title>Place Jemaa el-Fna à Marrakech, départ des circuits vers Merzouga</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/toubkal.jpg</image:loc>
+      <image:title>Toubkal, Haut Atlas (Atlas Mountains), Maroc</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/tamellalt-village-vue.jpg</image:loc>
+      <image:title>Tamellalt près de Boumalne Dadès, vallée du Dadès</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/vallee-du-dades.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/vallee-du-dades.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/dades-valley.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/vallee-du-dades.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/vallee-dades.jpg</image:loc><image:title>La vallée du Dadès verte entre les falaises rouges, près de Tamellalt, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/dades-valley.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/vallee-du-dades.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/dades-valley.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/vallee-du-dades.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/vallee-dades.jpg</image:loc><image:title>La vallée du Dadès verte entre les falaises rouges, près de Tamellalt, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/doigts-de-singe-monkey-fingers.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/doigts-de-singe-monkey-fingers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/monkey-fingers-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/doigts-de-singe-monkey-fingers.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/galerie-the-doigts-de-singe.jpg</image:loc><image:title>Thé berbère servi face aux formations des Doigts de Singe, gorges du Dadès, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/monkey-fingers-morocco.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/doigts-de-singe-monkey-fingers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/monkey-fingers-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/doigts-de-singe-monkey-fingers.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/galerie-the-doigts-de-singe.jpg</image:loc><image:title>Thé berbère servi face aux formations des Doigts de Singe, gorges du Dadès, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/gorges-du-todra.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/gorges-du-todra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/todgha-gorges.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/gorges-du-todra.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/todra.jpg</image:loc><image:title>Les falaises verticales des gorges du Todra près de Tinghir, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/todgha-gorges.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/gorges-du-todra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/todgha-gorges.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/gorges-du-todra.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/todra.jpg</image:loc><image:title>Les falaises verticales des gorges du Todra près de Tinghir, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/merzouga-erg-chebbi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/merzouga-erg-chebbi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/merzouga-desert-erg-chebbi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/merzouga-erg-chebbi.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/dunes-sahara.jpg</image:loc><image:title>Dunes de l&#x27;Erg Chebbi à Merzouga, désert du Sahara, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/merzouga-desert-erg-chebbi.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/merzouga-erg-chebbi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/merzouga-desert-erg-chebbi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/merzouga-erg-chebbi.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/dunes-sahara.jpg</image:loc><image:title>Dunes de l&#x27;Erg Chebbi à Merzouga, désert du Sahara, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/desert-du-sahara-maroc.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/desert-du-sahara-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/sahara-desert-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/desert-du-sahara-maroc.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/bivouac-desert.jpg</image:loc><image:title>Bivouac dans les dunes du désert du Sahara au Maroc, au crépuscule</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/sahara-desert-morocco.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/desert-du-sahara-maroc.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/sahara-desert-morocco.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/desert-du-sahara-maroc.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/bivouac-desert.jpg</image:loc><image:title>Bivouac dans les dunes du désert du Sahara au Maroc, au crépuscule</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/marrakech.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/marrakech.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/marrakech.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/marrakech.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/marrakech.jpg</image:loc><image:title>La place Jemaa el-Fna à Marrakech à la tombée de la nuit, minaret de la Koutoubia</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/marrakech.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/marrakech.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/marrakech.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/marrakech.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/marrakech.jpg</image:loc><image:title>La place Jemaa el-Fna à Marrakech à la tombée de la nuit, minaret de la Koutoubia</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/ouarzazate.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/ouarzazate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/ouarzazate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/ouarzazate.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/ouarzazate.jpg</image:loc><image:title>Kasbah en pisé à Ouarzazate, porte du désert du sud marocain</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/ouarzazate.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/ouarzazate.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/ouarzazate.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/ouarzazate.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/ouarzazate.jpg</image:loc><image:title>Kasbah en pisé à Ouarzazate, porte du désert du sud marocain</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/tinghir.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/tinghir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/tinghir.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/tinghir.html"/>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/tinghir.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/tinghir.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/tinghir.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/tinghir.html"/>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/boumalne-dades.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/boumalne-dades.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/boumalne-dades.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/boumalne-dades.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/tamellalt-village-vue.jpg</image:loc><image:title>Le village de Tamellalt près de Boumalne Dadès, au pied des montagnes du Dadès</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/boumalne-dades.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/boumalne-dades.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/boumalne-dades.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/boumalne-dades.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/tamellalt-village-vue.jpg</image:loc><image:title>Le village de Tamellalt près de Boumalne Dadès, au pied des montagnes du Dadès</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/skoura-kasbah-amridil.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/skoura-kasbah-amridil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/skoura-amridil-kasbah.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/skoura-kasbah-amridil.html"/>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/skoura-amridil-kasbah.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/skoura-kasbah-amridil.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/skoura-amridil-kasbah.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/skoura-kasbah-amridil.html"/>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/ait-ben-haddou.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/ait-ben-haddou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/ait-ben-haddou.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/ait-ben-haddou.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/ait-ben-haddou.jpg</image:loc><image:title>Le ksar en pisé d&#x27;Aït Benhaddou, classé à l&#x27;UNESCO, sud du Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/ait-ben-haddou.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/ait-ben-haddou.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/ait-ben-haddou.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/ait-ben-haddou.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/ait-ben-haddou.jpg</image:loc><image:title>Le ksar en pisé d&#x27;Aït Benhaddou, classé à l&#x27;UNESCO, sud du Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/vallee-des-roses.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/vallee-des-roses.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/rose-valley.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/vallee-des-roses.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/vallee-roses.jpg</image:loc><image:title>La vallée des Roses près de Kelaat M&#x27;Gouna, entre kasbahs et jardins, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/rose-valley.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/vallee-des-roses.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/rose-valley.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/vallee-des-roses.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/vallee-roses.jpg</image:loc><image:title>La vallée des Roses près de Kelaat M&#x27;Gouna, entre kasbahs et jardins, Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/haut-atlas-toubkal.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/haut-atlas-toubkal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/atlas-mountains-toubkal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/haut-atlas-toubkal.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/toubkal.jpg</image:loc><image:title>Le massif du Toubkal dans le Haut Atlas, plus haut sommet du Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/atlas-mountains-toubkal.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/haut-atlas-toubkal.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/atlas-mountains-toubkal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/haut-atlas-toubkal.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/toubkal.jpg</image:loc><image:title>Le massif du Toubkal dans le Haut Atlas, plus haut sommet du Maroc</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/destinations/vallee-du-draa.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/vallee-du-draa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/draa-valley.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/vallee-du-draa.html"/>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/destinations/draa-valley.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/destinations/vallee-du-draa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/destinations/draa-valley.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/destinations/vallee-du-draa.html"/>
   </url>
 </urlset>
