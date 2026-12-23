@@ -51,8 +51,8 @@
 <link rel="alternate" hreflang="ar" href="https://berbernomadtrekking.com/?lang=ar">
 <link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M8 82 L38 26 L54 54 L66 34 L92 82 Z' fill='%23a63d1c'/%3E%3Ccircle cx='76' cy='20' r='9' fill='%23c98a2d'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="assets/hero-dades-poster-desktop.jpg?v=hero-34-49" fetchpriority="high" media="(min-width: 721px)">
-<link rel="preload" as="image" href="assets/hero-dades-poster-mobile.jpg?v=hero-34-49" fetchpriority="high" media="(max-width: 720px)">
+<link rel="preload" as="image" href="assets/hero-pattes-singe-poster-desktop.jpg?v=pattes-singe-1" fetchpriority="high" media="(min-width: 721px)">
+<link rel="preload" as="image" href="assets/hero-pattes-singe-poster-mobile.jpg?v=pattes-singe-1" fetchpriority="high" media="(max-width: 720px)">
 <link rel="dns-prefetch" href="https://wa.me">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -566,7 +566,7 @@ footer a{color:#f0c9a8}
    sur mobile le format vertical montre presque toute la scène,
    guesthouse comprise. Menu, titre, boutons et badges par-dessus. */
 .hero{min-height:100vh;min-height:100svh;width:100%}
-.hero img.bg,.hero video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.hero img.bg,.hero video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .hero video.bg{transition:opacity .7s linear;pointer-events:none}
 .hero::after{z-index:2}
 .hero::after{background:linear-gradient(90deg,rgba(46,20,4,.30) 0%,rgba(46,20,4,.06) 54%,transparent 80%),linear-gradient(180deg,rgba(46,20,4,.42) 0%,transparent 30%,transparent 58%,rgba(46,20,4,.62) 100%)}
@@ -581,7 +581,7 @@ footer a{color:#f0c9a8}
   .hero-btns{margin-bottom:22px}
 }
 @media (max-width:899px){
-  .hero img.bg,.hero video.bg{object-position:54% 50%}
+  .hero img.bg,.hero video.bg{object-position:50% 50%}
   .hero-in{padding-top:92px;padding-bottom:24px}
   .hero-btns{padding-top:36px}
   .hero h1{font-size:clamp(2.15rem,10vw,2.7rem);margin-bottom:8px}
@@ -1252,19 +1252,24 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 <main id="main">
 <div class="page active" data-page="accueil">
 <div class="hero" id="accueil">
-  <img class="bg" fetchpriority="high" src="assets/hero-dades-poster-desktop.jpg?v=hero-34-49" alt="Les formations rocheuses des Doigts de Singe dans les gorges du Dadès, au-dessus de la vallée verte de Tamellalt" width="720" height="1280" decoding="async">
-  <video class="bg" autoplay muted loop playsinline preload="auto" disablepictureinpicture poster="assets/hero-dades-poster-desktop.jpg?v=hero-34-49" aria-hidden="true" tabindex="-1">
-    <source src="assets/hero-dades-desktop.mp4?v=hero-34-49" type="video/mp4">
+  <!-- TEST Pattes de Singe (23/12/2026) : aucune vidéo libre de droits des Pattes de Singe
+       n'existe sur Pexels/Pixabay/Mixkit/Coverr/Wikimedia. Fond réalisé à partir de la photo
+       libre haute résolution du lieu exact (Elena Tatiana Chis, CC BY-SA 4.0, Wikimedia Commons),
+       panoramique lent 15 s, bureau 1920x1080 + mobile 1080x1920.
+       Ancienne vidéo conservée pour retour arrière : assets/hero-dades-desktop.mp4,
+       hero-dades-mobile.mp4 et posters hero-dades-poster-*.jpg. -->
+  <img class="bg" fetchpriority="high" src="assets/hero-pattes-singe-poster-desktop.jpg?v=pattes-singe-1" alt="Les Pattes de Singe, formations rocheuses rouges des gorges du Dadès, au-dessus des arbres verts de la vallée sous un ciel bleu" width="1920" height="1080" decoding="async">
+  <video class="bg" autoplay muted loop playsinline preload="auto" disablepictureinpicture poster="assets/hero-pattes-singe-poster-desktop.jpg?v=pattes-singe-1" aria-hidden="true" tabindex="-1">
+    <source src="assets/hero-pattes-singe-desktop.mp4?v=pattes-singe-1" type="video/mp4">
   </video>
-  <video class="bg" autoplay muted loop playsinline preload="auto" disablepictureinpicture poster="assets/hero-dades-poster-desktop.jpg?v=hero-34-49" aria-hidden="true" tabindex="-1" style="opacity:0">
-    <source src="assets/hero-dades-desktop.mp4?v=hero-34-49" type="video/mp4">
+  <video class="bg" autoplay muted loop playsinline preload="auto" disablepictureinpicture poster="assets/hero-pattes-singe-poster-desktop.jpg?v=pattes-singe-1" aria-hidden="true" tabindex="-1" style="opacity:0">
+    <source src="assets/hero-pattes-singe-desktop.mp4?v=pattes-singe-1" type="video/mp4">
   </video>
   <script>
     /* Boucle Hero sans écran noir ni coupure : deux lecteurs identiques
        (autoplay, muted, playsinline, loop, aucun contrôle) se relaient
        en fondu croisé de 0,7 s avant la fin, si bien que le redémarrage
-       de la boucle n'est jamais visible. Le fichier lui-même se termine
-       déjà en fondu enchaîné vers son début. */
+       de la boucle n'est jamais visible. */
     (function(){
       var videos = Array.prototype.slice.call(document.querySelectorAll(".hero video.bg"));
       var heroImg = document.querySelector(".hero img.bg");
@@ -1274,10 +1279,10 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
         return;
       }
       var mobile = window.matchMedia("(max-width: 899px)").matches;
-      var src = mobile ? "assets/hero-dades-mobile.mp4?v=hero-34-49"
-                       : "assets/hero-dades-desktop.mp4?v=hero-34-49";
-      var poster = mobile ? "assets/hero-dades-poster-mobile.jpg?v=hero-34-49"
-                          : "assets/hero-dades-poster-desktop.jpg?v=hero-34-49";
+      var src = mobile ? "assets/hero-pattes-singe-mobile.mp4?v=pattes-singe-1"
+                       : "assets/hero-pattes-singe-desktop.mp4?v=pattes-singe-1";
+      var poster = mobile ? "assets/hero-pattes-singe-poster-mobile.jpg?v=pattes-singe-1"
+                          : "assets/hero-pattes-singe-poster-desktop.jpg?v=pattes-singe-1";
       if (heroImg) heroImg.src = poster;
       videos.forEach(function(v){
         v.muted = true; v.playsInline = true; v.poster = poster;
@@ -2430,6 +2435,7 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
       <p>Treks, circuits privés et maison d'hôtes familiale à Tamellalt, gorges du Dadès (45150 Boumalne Dadès, Maroc). Téléphone &amp; WhatsApp&nbsp;: <a href="tel:+212698802587">+212 698 802 587</a>.</p>
       <p><span class="stars" aria-hidden="true">★★★★★</span> 4,9/5 sur TripAdvisor (55 avis) · 9,3/10 sur Booking.com (479 avis)</p>
       <p>Email&nbsp;: <a href="mailto:info@berbernomadtrekking.com">info@berbernomadtrekking.com</a></p>
+      <p style="font-size:.82rem;opacity:.75">Photo d’accueil (Pattes de Singe) : <a href="https://commons.wikimedia.org/wiki/File:Monkey_Fingers_Dades_Gorge.jpg" target="_blank" rel="noopener">Elena Tatiana Chis</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons.</p>
     </div>
     <nav class="foot-links" aria-label="Navigation du site">
       <b>Le site</b>
