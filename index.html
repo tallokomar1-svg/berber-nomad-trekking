@@ -1124,15 +1124,16 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
   .nav-actions .nav-cta{padding:8px 9px!important;font-size:.78rem}
   .lang-wrap select{max-width:86px;padding:8px 20px 8px 8px;font-size:.78rem}
 }
-/* Onglets du menu déplacés vers la droite (demande d'Omar,
-   23 déc.) : « Accueil » jusqu'à « Avis » sont regroupés à droite
-   de la barre, juste avant « Réserver en direct » et la langue ;
-   le titre reste seul à gauche. Bureau uniquement — le menu
-   mobile déroulant ne change pas. */
+/* Onglets du menu au milieu de la barre (demande d'Omar,
+   23 déc.) : « Accueil » jusqu'à « Avis » sont centrés dans
+   l'espace entre le titre « Berber Nomad Trekking » à gauche
+   et « Réserver en direct » + la langue à droite, avec la même
+   distance des deux côtés. Bureau uniquement — le menu mobile
+   déroulant ne change pas. */
 @media (min-width:901px){
-  .nav-links{margin-left:auto}
+  .nav-links{margin-left:auto;margin-right:auto}
   .nav-actions{margin-left:0}
-  [dir="rtl"] .nav-links{margin-left:0;margin-right:auto}
+  [dir="rtl"] .nav-links{margin-left:auto;margin-right:auto}
   [dir="rtl"] .nav-actions{margin-right:0}
 }
 
@@ -1163,6 +1164,54 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 .dest-faq{max-width:80ch}
 .dest-faq h3{font-size:1.5rem;font-weight:600;margin:28px 0 8px}
 .dest-faq p{color:var(--muted);margin:0}
+
+/* Onglet Trek — présentation uniforme des blocs « Expériences à
+   ajouter » et « Infos pratiques » (demande d'Omar, 23 déc.) :
+   même en-tête, même grille, mêmes cartes, mêmes titres et textes,
+   à toutes les largeurs. Les quatre services juste au-dessus
+   partagent le même style de carte pour garder l'ensemble cohérent. */
+.treks .services{gap:20px}
+.treks .service,
+.treks .trek-panel .trek-panel-card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius,24px);box-shadow:var(--shadow-sm);
+  padding:24px;
+}
+.treks .service::before,
+.treks .trek-panel .trek-panel-card::before{
+  content:"";display:block;width:34px;height:3px;border-radius:999px;
+  background:var(--gold);margin-bottom:16px;
+}
+.treks .service h3,
+.treks .trek-panel .trek-panel-card h3,
+.treks .trek-panel .trek-panel-card dt{
+  font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;
+  font-size:1.4rem;line-height:1.15;color:var(--ink);margin:0 0 8px;
+}
+.treks .service p,
+.treks .trek-panel .trek-panel-card p,
+.treks .trek-panel .trek-panel-card dd{
+  margin:0;color:var(--muted);font-size:.96rem;line-height:1.6;
+}
+.treks .trek-panel{margin-top:56px;padding-top:44px;border-top:1px solid var(--line)}
+.treks .trek-panel .sec-head{margin-bottom:28px}
+.treks .trek-panel .trek-panel-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;margin:0;align-items:stretch;
+}
+.treks .trek-panel .trek-panel-card{
+  display:flex;flex-direction:column;min-height:200px;
+  transition:none;
+}
+.treks .trek-panel .trek-panel-card:hover{transform:none;box-shadow:var(--shadow-sm)}
+@media (max-width:980px){
+  .treks .trek-panel .trek-panel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:620px){
+  .treks .trek-panel{margin-top:44px;padding-top:36px}
+  .treks .trek-panel .trek-panel-grid{grid-template-columns:1fr}
+  .treks .trek-panel .trek-panel-card{min-height:0}
+}
 </style>
 </head>
 <body class="home-hero">
@@ -1499,39 +1548,39 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
         <h3>Cuisine familiale</h3>
         <p>Tajines et couscous préparés par la famille, pain maison, thé à la menthe&nbsp;: la table fait partie du voyage — nos avis en témoignent.</p>
       </div>
-    
-    <div class="spice">
+    </div>
+
+    <div class="spice trek-panel">
       <div class="sec-head">
         <p class="kicker">Expériences à ajouter</p>
         <h2>Pimentez votre voyage</h2>
         <p>Ajoutez une nuit, un repas, une rencontre : dites-nous ce qui vous ferait plaisir, nous l'intégrons à votre itinéraire et au devis écrit, sans surprise.</p>
       </div>
-      <div class="why">
-        <div class="card"><h3>Une nuit chez une famille nomade</h3><p>Dans la vallée du Dadès, partager le thé, le dîner et la nuit sous les étoiles, comme le racontent nos voyageurs.</p></div>
-        <div class="card"><h3>Une nuit de plus dans le désert</h3><p>Rester une journée entière dans les dunes de Merzouga : lever de soleil, marche dans l'Erg Chebbi et second bivouac.</p></div>
-        <div class="card"><h3>Cours de cuisine en famille</h3><p>Apprendre le tajine et le pain maison à Tafsut Guesthouse, puis passer à table avec la famille.</p></div>
-        <div class="card"><h3>Dîner et petit-déjeuner à Tafsut</h3><p>La table familiale face aux Doigts de Singe : tajines, couscous, options halal, végétariennes et véganes.</p></div>
-        <div class="card"><h3>Thé chez une famille de la vallée</h3><p>Une halte dans un village berbère pendant la randonnée, pour rencontrer ceux qui vivent ici toute l'année.</p></div>
-        <div class="card"><h3>Autre envie ? Demandez-nous</h3><p>Hammam, quad dans le désert, location de vélos ou de voiture… Écrivez-nous : nous vous dirons honnêtement ce qui est possible, et à quelles conditions, avant toute confirmation.</p></div>
+      <div class="why trek-panel-grid">
+        <div class="card trek-panel-card"><h3>Une nuit chez une famille nomade</h3><p>Dans la vallée du Dadès, partager le thé, le dîner et la nuit sous les étoiles, comme le racontent nos voyageurs.</p></div>
+        <div class="card trek-panel-card"><h3>Une nuit de plus dans le désert</h3><p>Rester une journée entière dans les dunes de Merzouga : lever de soleil, marche dans l'Erg Chebbi et second bivouac.</p></div>
+        <div class="card trek-panel-card"><h3>Cours de cuisine en famille</h3><p>Apprendre le tajine et le pain maison à Tafsut Guesthouse, puis passer à table avec la famille.</p></div>
+        <div class="card trek-panel-card"><h3>Dîner et petit-déjeuner à Tafsut</h3><p>La table familiale face aux Doigts de Singe : tajines, couscous, options halal, végétariennes et véganes.</p></div>
+        <div class="card trek-panel-card"><h3>Thé chez une famille de la vallée</h3><p>Une halte dans un village berbère pendant la randonnée, pour rencontrer ceux qui vivent ici toute l'année.</p></div>
+        <div class="card trek-panel-card"><h3>Autre envie ? Demandez-nous</h3><p>Hammam, quad dans le désert, location de vélos ou de voiture… Écrivez-nous : nous vous dirons honnêtement ce qui est possible, et à quelles conditions, avant toute confirmation.</p></div>
       </div>
     </div>
 
-    <div class="spice">
+    <div class="spice trek-panel">
       <div class="sec-head">
         <p class="kicker">Infos pratiques</p>
         <h2>Quand partir, comment venir</h2>
         <p>La meilleure saison dépend du voyage : voici nos repères, en toute honnêteté, pour choisir vos dates.</p>
       </div>
-      <dl class="practical">
-        <div class="prow"><dt>Dadès et Doigts de Singe</dt><dd>Mars à mai et septembre à novembre : températures douces pour marcher. Hiver souvent ensoleillé mais nuits fraîches ; été chaud en journée, avec des départs tôt le matin.</dd></div>
-        <div class="prow"><dt>Désert de Merzouga</dt><dd>Octobre à avril pour des journées agréables et des nuits fraîches sous les étoiles. En été, la chaleur est très forte : nous déconseillons les longues traversées.</dd></div>
-        <div class="prow"><dt>Toubkal (4 167 m)</dt><dd>Avril à octobre pour l'ascension classique. En hiver, neige et équipement technique (crampons, piolet) indispensables : demandez-nous avant de réserver.</dd></div>
-        <div class="prow"><dt>Venir en avion</dt><dd>Comptez environ 3 h à 3 h 30 de vol entre l'Europe de l'Ouest et Marrakech, à titre indicatif selon la ville de départ. Nous organisons ensuite votre transfert ou votre circuit.</dd></div>
-        <div class="prow"><dt>Décalage horaire</dt><dd>Le Maroc vit en général à la même heure que la France en hiver, et avec une heure de moins en été. Vérifiez l'heure locale avant votre départ, notamment pendant le Ramadan.</dd></div>
-        <div class="prow"><dt>Temps de route</dt><dd>Depuis Tamellalt : Boumalne Dadès 15 km (environ 20 minutes), gorges du Todra environ 1 h, Ouarzazate environ 2 h, Merzouga environ 5 h, Marrakech environ 5 h par le col du Tizi n'Tichka. Temps indicatifs, selon la route et les haltes photo.</dd></div>
+      <dl class="practical trek-panel-grid">
+        <div class="prow trek-panel-card"><dt>Dadès et Doigts de Singe</dt><dd>Mars à mai et septembre à novembre : températures douces pour marcher. Hiver souvent ensoleillé mais nuits fraîches ; été chaud en journée, avec des départs tôt le matin.</dd></div>
+        <div class="prow trek-panel-card"><dt>Désert de Merzouga</dt><dd>Octobre à avril pour des journées agréables et des nuits fraîches sous les étoiles. En été, la chaleur est très forte : nous déconseillons les longues traversées.</dd></div>
+        <div class="prow trek-panel-card"><dt>Toubkal (4 167 m)</dt><dd>Avril à octobre pour l'ascension classique. En hiver, neige et équipement technique (crampons, piolet) indispensables : demandez-nous avant de réserver.</dd></div>
+        <div class="prow trek-panel-card"><dt>Venir en avion</dt><dd>Comptez environ 3 h à 3 h 30 de vol entre l'Europe de l'Ouest et Marrakech, à titre indicatif selon la ville de départ. Nous organisons ensuite votre transfert ou votre circuit.</dd></div>
+        <div class="prow trek-panel-card"><dt>Décalage horaire</dt><dd>Le Maroc vit en général à la même heure que la France en hiver, et avec une heure de moins en été. Vérifiez l'heure locale avant votre départ, notamment pendant le Ramadan.</dd></div>
+        <div class="prow trek-panel-card"><dt>Temps de route</dt><dd>Depuis Tamellalt : Boumalne Dadès 15 km (environ 20 minutes), gorges du Todra environ 1 h, Ouarzazate environ 2 h, Merzouga environ 5 h, Marrakech environ 5 h par le col du Tizi n'Tichka. Temps indicatifs, selon la route et les haltes photo.</dd></div>
       </dl>
     </div>
-</div>
   </div>
 </section>
 
