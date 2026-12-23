@@ -1072,11 +1072,6 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 html[data-theme] .brand-logo .brand-text{color:var(--ink)}
 body.home-hero:not(.nav-solid) .brand-logo .brand-text{color:#fff}
 @media (max-width:1240px){.brand-logo img{height:48px}}
-@media (max-width:1280px){
-  /* Le logo porte déjà le nom : le texte à côté s'efface pour garder
-     le menu sur une seule ligne. */
-  .brand-text{display:none}
-}
 @media (max-width:900px){.brand-logo img{height:46px}}
 /* Menu bureau resserré pour accueillir le logo sans pousser le
    sélecteur de langue hors de l'écran. */
@@ -1130,7 +1125,7 @@ body.home-hero:not(.nav-solid) .brand-logo .brand-text{color:#fff}
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand brand-logo" href="#/accueil"><img src="assets/logo-berber-nomad.jpg" alt="" width="196" height="137" decoding="async"><span class="brand-text">Berber Nomad <span>Trekking</span><small>Tafsut Guesthouse · Dadès</small></span></a>
+    <a class="brand brand-logo" href="#/accueil"><span class="brand-text">Berber Nomad <span>Trekking</span><small>Tafsut Guesthouse · Dadès</small></span></a>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
     </button>
