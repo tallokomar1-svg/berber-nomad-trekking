@@ -1076,11 +1076,34 @@ body.home-hero:not(.nav-solid) .brand-logo .brand-text{color:#fff}
   .nav-actions .nav-cta{padding:9px 13px!important;font-size:.88rem}
   .lang-wrap select{max-width:134px;padding:8px 24px 8px 10px}
 }
-/* Petit espace entre le titre Berber Nomad Trekking / Tafsut
-   Guesthouse et les liens du menu, pour aérer la barre du haut. */
-.nav .brand-logo{margin-inline-end:20px}
-@media (max-width:1280px){.nav .brand-logo{margin-inline-end:12px}}
-@media (max-width:900px){.nav .brand-logo{margin-inline-end:8px}}
+/* Barre du haut aérée (demande d'Omar, 23 déc.) : un vrai espace
+   entre le titre Berber Nomad Trekking / Tafsut Guesthouse et le
+   reste du menu, et les éléments décollés des coins gauche et
+   droit — ils étaient trop serrés. */
+@media (min-width:901px){
+  .nav .wrap{max-width:1420px;padding:0 32px}
+  .nav-in{gap:26px}
+  .nav-actions{gap:12px}
+}
+@media (max-width:1400px){
+  .nav .wrap{padding:0 28px}
+  .nav-in{gap:22px}
+}
+@media (max-width:1280px){
+  .nav .wrap{padding:0 24px}
+  .nav-in{gap:18px}
+}
+@media (max-width:1080px){
+  .nav .wrap{padding:0 20px}
+  .nav-in{gap:14px}
+}
+@media (max-width:900px){
+  .nav-in{gap:14px}
+}
+@media (max-width:640px){
+  .nav .wrap{padding:0 18px}
+  .nav-in{gap:12px}
+}
 </style>
 </head>
 <body class="home-hero">
