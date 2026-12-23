@@ -1063,19 +1063,11 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 /* Lien Facebook (pied de page) : icône + libellé alignés. */
 .fb-link{display:inline-flex;align-items:center;gap:9px}
 .fb-link svg{width:20px;height:20px;flex:none}
-/* Ancien logo Berber Nomad Trekking (récupéré sur Facebook) en haut à
-   gauche, dans le menu, à côté du nom ; lien vers l'accueil. Recadré
-   serré sur les pics et le nom pour rester lisible, fond anthracite
-   d'origine en tuile arrondie (se fond sur la vidéo, net sur le crème). */
-.brand-logo{display:inline-flex;align-items:center;gap:11px;flex:none}
-.brand-logo img{height:54px;width:auto;flex:none;border-radius:10px;border:1px solid rgba(240,201,168,.55);box-shadow:0 6px 18px rgba(20,10,2,.35)}
-.brand-text{line-height:1.1}
-html[data-theme] .brand-logo .brand-text{color:var(--ink)}
-body.home-hero:not(.nav-solid) .brand-logo .brand-text{color:#fff}
-@media (max-width:1240px){.brand-logo img{height:48px}}
-@media (max-width:900px){.brand-logo img{height:46px}}
-/* Menu bureau resserré pour accueillir le logo sans pousser le
-   sélecteur de langue hors de l'écran. */
+/* Pas de logo en haut à gauche (demande d'Omar, 23 déc.) : seul le
+   nom « Berber Nomad Trekking / Tafsut Guesthouse · Dadès » en texte,
+   lien vers l'accueil, visible à toutes les largeurs. */
+/* Menu bureau resserré pour garder le sélecteur de langue
+   dans l'écran, sur une seule ligne. */
 @media (min-width:901px){
   .nav .wrap{max-width:1360px;padding:0 20px}
   .nav-in{gap:8px}
@@ -1100,13 +1092,11 @@ body.home-hero:not(.nav-solid) .brand-logo .brand-text{color:#fff}
   .nav .wrap{padding:0 28px}
   .nav-in{gap:22px}
   .brand{font-size:1.24rem}
-  .brand-logo img{height:50px}
   .nav-links a{padding:9px 6px}
 }
 @media (min-width:901px) and (max-width:1280px){
   .nav .wrap{padding:0 24px}
   .nav-in{gap:18px}
-  .brand-logo img{height:48px}
 }
 @media (min-width:901px) and (max-width:1080px){
   .nav .wrap{padding:0 20px}
@@ -1120,13 +1110,36 @@ body.home-hero:not(.nav-solid) .brand-logo .brand-text{color:#fff}
   .nav .wrap{padding:0 18px}
   .nav-in{gap:12px}
 }
+/* Sans le logo, le nom en texte prend plus de place : entre 901 et
+   1060 px, menu légèrement resserré pour rester sur une ligne. */
+@media (min-width:901px) and (max-width:1060px){
+  .nav .wrap{padding:0 16px}
+  .nav-in{gap:9px}
+  .brand{font-size:.95rem}
+  .brand small{display:none}
+  .nav-links a{padding:8px 4px;font-size:.78rem}
+  .nav-actions{gap:7px}
+  .nav-actions .nav-cta{padding:8px 9px!important;font-size:.78rem}
+  .lang-wrap select{max-width:86px;padding:8px 20px 8px 8px;font-size:.78rem}
+}
+/* Onglets du menu déplacés vers la droite (demande d'Omar,
+   23 déc.) : « Accueil » jusqu'à « Avis » sont regroupés à droite
+   de la barre, juste avant « Réserver en direct » et la langue ;
+   le titre reste seul à gauche. Bureau uniquement — le menu
+   mobile déroulant ne change pas. */
+@media (min-width:901px){
+  .nav-links{margin-left:auto}
+  .nav-actions{margin-left:0}
+  [dir="rtl"] .nav-links{margin-left:0;margin-right:auto}
+  [dir="rtl"] .nav-actions{margin-right:0}
+}
 </style>
 </head>
 <body class="home-hero">
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand brand-logo" href="#/accueil"><span class="brand-text">Berber Nomad <span>Trekking</span><small>Tafsut Guesthouse · Dadès</small></span></a>
+    <a class="brand" href="#/accueil">Berber Nomad <span>Trekking</span><small>Tafsut Guesthouse · Dadès</small></a>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
     </button>
