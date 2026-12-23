@@ -754,11 +754,8 @@ html[data-theme] .foot-links a:hover{color:var(--footer-ink)}
 }
 
 .coord b{overflow-wrap:anywhere}
-.legal{display:grid;grid-template-columns:1fr 1.4fr;gap:18px 48px;margin-top:46px;padding-top:30px;border-top:1px solid color-mix(in srgb, var(--footer-ink) 28%, transparent)}
-.legal h2{font-size:1.45rem;color:var(--footer-ink);margin:0 0 10px}
-.legal p{margin:0 0 10px;font-size:.92rem;line-height:1.6;color:color-mix(in srgb, var(--footer-ink) 92%, transparent)}
-.legal a{overflow-wrap:anywhere}
-@media (max-width:820px){.legal{grid-template-columns:1fr}}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid color-mix(in srgb, var(--footer-ink) 28%, transparent)}
+.foot-bottom p{margin:0;font-size:.88rem;line-height:1.6;color:color-mix(in srgb, var(--footer-ink) 85%, transparent)}
 input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#b3261e!important;box-shadow:0 0 0 3px rgba(179,38,30,.22)}
 #formMsg{font-weight:600}
 
@@ -2383,7 +2380,6 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
       <a href="#/galerie">Galerie photos</a>
       <a href="#/avis">Avis voyageurs</a>
       <a href="#/contact">Contact &amp; réservation</a>
-      <a href="#mentions-legales">Mentions légales &amp; confidentialité</a>
     </nav>
     <nav class="foot-links" aria-label="Nos voyages populaires">
       <b>Nos voyages populaires</b>
@@ -2405,21 +2401,8 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
       <a class="fb-link" href="https://www.facebook.com/berbernomadtrekking/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg><span>Suivez-nous sur Facebook</span></a>
     </nav>
   </div>
-  <div class="wrap legal" id="mentions-legales">
-    <div>
-      <h2>Mentions légales</h2>
-      <p>Berber Nomad Trekking et Tafsut Guesthouse — Tamellalt, gorges du Dadès, 45150 Boumalne Dadès, Maroc. Téléphone et WhatsApp : +212 698 802 587. Email : info@berbernomadtrekking.com.</p>
-      <p>Responsable du site : Berber Nomad Trekking / Tafsut Guesthouse, à Tamellalt.</p>
-      <p>Hébergement : OVH SAS (OVHcloud), 2 rue Kellermann, 59100 Roubaix, France — www.ovhcloud.com. RCS Lille Métropole 424 761 419 00045.</p>
-      <p>Photos et textes de ce site : Berber Nomad Trekking et Tafsut Guesthouse, sauf mention contraire. Toute réutilisation demande notre accord écrit.</p>
-    </div>
-    <div>
-      <h2>Confidentialité et cookies</h2>
-      <p>Ce site ne dépose pas de cookies de mesure d'audience ou de publicité et ne crée pas de compte visiteur.</p>
-      <p>Les informations que vous écrivez dans le formulaire servent uniquement à préparer votre message : il s'ouvre dans WhatsApp ou dans votre messagerie, et rien n'est envoyé ni conservé par le site avant que vous l'envoyiez vous-même.</p>
-      <p>Google Fonts charge les polices du site et Google Maps affiche la carte : ces services de Google peuvent recevoir votre adresse IP et déposer leurs propres cookies selon leurs conditions. Les liens externes (WhatsApp, TripAdvisor, Booking.com, météo) ouvrent des sites tiers, régis par leurs propres politiques de confidentialité.</p>
-      <p>Pour toute question sur vos données ou pour demander la suppression d'un échange, écrivez à info@berbernomadtrekking.com ou sur WhatsApp au +212 698 802 587.</p>
-    </div>
+  <div class="wrap foot-bottom">
+    <p>© Berber Nomad Trekking &amp; Tafsut Guesthouse — Tamellalt, gorges du Dadès, Maroc.</p>
   </div>
 </footer>
 
@@ -2772,12 +2755,6 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
     var href = a.getAttribute("href") || "";
     if (href.length < 2) return;
     e.preventDefault();
-    if (href === "#mentions-legales") {
-      var legal = document.getElementById("mentions-legales");
-      if (legal) legal.scrollIntoView({behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
-      closeMenu();
-      return;
-    }
     goTo(parseRoute(href), href);
   }, true);
 
