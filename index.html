@@ -235,10 +235,11 @@ dialog#lightbox button{position:absolute;top:10px;right:10px;width:44px;height:4
 .score-num{background:var(--indigo);color:#fff;border-radius:14px 14px 14px 4px;padding:10px 16px;font-family:"Cormorant Garamond",serif;font-size:2.2rem;font-weight:700;line-height:1}
 .score-top b{font-size:1.15rem;display:block}
 .score-top span{color:var(--muted);font-size:.92rem}
+html .score-card .score-top .score-num,html[data-theme] .score-card .score-top .score-num{color:#fff;font-size:2.2rem}
 .bars{display:grid;gap:9px}
 .bar{display:grid;grid-template-columns:128px 1fr 36px;align-items:center;gap:12px;font-size:.92rem}
 .bar .track{height:8px;border-radius:99px;background:var(--sand);overflow:hidden}
-.bar .fill{height:100%;background:var(--terra);border-radius:99px}
+.bar .fill{display:block;height:100%;background:var(--terra);border-radius:99px}
 .bar b{text-align:right}
 @media (max-width:480px){ .bar{grid-template-columns:104px 1fr 34px;font-size:.86rem} }
 .amenities{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin:20px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.97rem}
@@ -1334,7 +1335,7 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="#/accueil">Berber Nomad <span>Trekking</span></a>
+    <a class="brand" translate="no" href="#/accueil">Berber Nomad <span>Trekking</span></a>
     <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu
     </button>
@@ -1343,7 +1344,7 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
       <a href="#/treks" data-nav="treks">Nos treks</a>
       <a href="#/maroc" data-nav="maroc">Découvrir le Maroc</a>
       <a href="#/guides" data-nav="guides">Guides</a>
-      <a href="#/guesthouse" data-nav="guesthouse">Tafsut Guesthouse</a>
+      <a href="#/guesthouse" data-nav="guesthouse" translate="no">Tafsut Guesthouse</a>
       <a href="#/galerie" data-nav="galerie">Galerie</a>
       <a href="#/avis" data-nav="avis">Avis</a>
       <a class="nav-cta" href="#/contact/contact" data-nav="contact">Réserver en direct</a>
@@ -2594,7 +2595,7 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 <footer>
   <div class="wrap foot-in">
     <div>
-      <a class="brand" href="#/accueil">Berber Nomad <span style="color:#e07a4a">Trekking</span></a>
+      <a class="brand" translate="no" href="#/accueil">Berber Nomad <span style="color:#e07a4a">Trekking</span></a>
       <p>Treks, circuits privés et maison d'hôtes familiale dans les gorges du Dadès (45150 Boumalne Dadès, Maroc). Téléphone &amp; WhatsApp&nbsp;: <a href="tel:+212698802587">+212 698 802 587</a>.</p>
       <p><span class="stars" aria-hidden="true">★★★★★</span> 4,9/5 sur TripAdvisor (55 avis) · 9,3/10 sur Booking.com (479 avis)</p>
       <p>Email&nbsp;: <a href="mailto:info@berbernomadtrekking.com">info@berbernomadtrekking.com</a></p>
@@ -2606,7 +2607,7 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
       <a href="#/maroc">Découvrir le Maroc</a>
       <a href="#/destinations">Destinations du sud-est</a>
       <a href="#/guides">Guides de voyage</a>
-      <a href="#/guesthouse">Tafsut Guesthouse</a>
+      <a href="#/guesthouse" translate="no">Tafsut Guesthouse</a>
       <a href="#/guesthouse/chambres">Nos chambres</a>
       <a href="#/galerie">Galerie photos</a>
       <a href="#/avis">Avis voyageurs</a>

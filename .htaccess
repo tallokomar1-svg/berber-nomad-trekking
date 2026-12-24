@@ -1,3 +1,19 @@
+# Masque la liste des fichiers des dossiers
+Options -Indexes
+
+# Page d'erreur du site
+ErrorDocument 404 /404.html
+
 RewriteEngine On
+
+# Adresse unique : https://berbernomadtrekking.com (sans www)
+RewriteCond %{HTTP_HOST} ^www\.berbernomadtrekking\.com$ [NC]
+RewriteRule ^ https://berbernomadtrekking.com%{REQUEST_URI} [L,R=301]
+
+# http vers https
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Dossiers sans page d'accueil (temporaire, en attendant de vraies pages)
+RewriteRule ^en/?$ https://berbernomadtrekking.com/?lang=en [L,R=302]
+RewriteRule ^(en/)?destinations/?$ https://berbernomadtrekking.com/#/destinations [L,NE,R=302]
