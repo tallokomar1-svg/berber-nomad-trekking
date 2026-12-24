@@ -1346,6 +1346,8 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 .trek-faits dd{margin:3px 0 0;color:var(--ink);font-size:.95rem;line-height:1.4}
 .trek{scroll-margin-top:90px}
 .reviews .review{margin:0}
+.foot-in{display:grid;grid-template-columns:1.6fr 1fr 1.25fr 1.35fr;gap:32px}
+@media (max-width:900px){.foot-in{grid-template-columns:1fr 1fr;gap:26px 20px}.foot-in>div:first-child,.foot-in>nav:last-child{grid-column:1/-1}}
 .fiche-in>p:first-child{margin-top:4px}
 @media (max-width:1000px){.choix-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:720px){
@@ -2683,29 +2685,19 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
     </div>
     <nav class="foot-links" aria-label="Navigation du site">
       <b>Le site</b>
-      <a href="#/accueil">Accueil</a>
       <a href="#/treks">Nos treks &amp; circuits</a>
-      <a href="#/maroc">Découvrir le Maroc</a>
+      <a href="#/guesthouse" translate="no">Tafsut Guesthouse</a>
       <a href="#/destinations">Destinations du sud-est</a>
       <a href="#/guides">Guides de voyage</a>
-      <a href="#/guesthouse" translate="no">Tafsut Guesthouse</a>
-      <a href="#/guesthouse/chambres">Nos chambres</a>
-      <a href="#/galerie">Galerie photos</a>
       <a href="#/avis">Avis voyageurs</a>
       <a href="#/contact">Contact &amp; réservation</a>
     </nav>
     <nav class="foot-links" aria-label="Nos voyages populaires">
       <b>Nos voyages populaires</b>
-      <a href="#/treks">Randonnée gorges du Dadès &amp; Doigts de Singe</a>
-      <a href="#/treks">Excursion désert de Merzouga &amp; Erg Chebbi</a>
-      <a href="#/treks">Trek du Toubkal &amp; Haut Atlas</a>
-      <a href="#/maroc">Circuit privé Marrakech → désert du Sahara</a>
-      <a href="#/maroc/international">Grand tour du Maroc 10–14 jours, depuis l'Europe, l'Amérique ou l'Australie</a>
-      <a href="#/guesthouse/chambres">Maison d'hôtes dans les gorges du Dadès</a>
-      <a href="#/destinations/vallee-dades">Que faire dans la vallée du Dadès</a>
-      <a href="#/destinations/merzouga-erg-chebbi">Merzouga &amp; Erg Chebbi, nuit dans le désert</a>
-      <a href="#/destinations/gorges-todra">Excursion aux gorges du Todra</a>
-      <a href="#/guides">Guides : Dadès, Merzouga, Toubkal, saison</a>
+      <a href="#/treks/trek-dades">Vallée du Dadès &amp; Doigts de Singe</a>
+      <a href="#/treks/trek-sahara">Désert du Sahara, Merzouga</a>
+      <a href="#/treks/trek-toubkal">Trek du Toubkal</a>
+      <a href="#/treks/trek-prive">Circuits privés au Maroc</a>
     </nav>
     <nav class="foot-links" aria-label="Nos fiches officielles">
       <b>Nos fiches officielles</b>
