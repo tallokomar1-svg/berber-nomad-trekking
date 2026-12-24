@@ -1414,9 +1414,9 @@ html[data-theme] .page .appel .btn-ghost,.page .appel .btn-ghost{color:#fff}
 .onglet:not([hidden]){animation:onglet .28s ease}
 @keyframes onglet{from{opacity:0;transform:translateY(6px)}}
 .onglet .fiche-itin{list-style:none;margin:0;padding:0}
-.onglet .fiche-itin li{position:relative;margin:0;padding:0 0 16px 28px;color:var(--ink)}
-.onglet .fiche-itin li::before{content:"";position:absolute;left:3px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--terra)}
-.onglet .fiche-itin li:not(:last-child)::after{content:"";position:absolute;left:8px;top:22px;bottom:-3px;width:1px;background:var(--line)}
+.onglet .fiche-itin li{position:relative;margin:0;padding:0 0 16px;padding-inline-start:28px;color:var(--ink)}
+.onglet .fiche-itin li::before{content:"";position:absolute;inset-inline-start:3px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--terra)}
+.onglet .fiche-itin li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:8px;top:22px;bottom:-3px;width:1px;background:var(--line)}
 .onglet-note{font-size:.9rem;margin:0}
 .onglet h4{font-family:"Archivo",system-ui,sans-serif;font-size:.95rem;color:var(--ink);margin:0 0 8px}
 .onglet p{margin:0 0 14px}
@@ -1588,8 +1588,7 @@ html[data-theme] .page .appel .btn-ghost,.page .appel .btn-ghost{color:#fff}
 .conseil .voyage-ph img{object-position:center}
 #guide-toubkal .voyage-ph img,#trek-toubkal .voyage-ph img,.tuile[data-lieu=toubkal] .tuile-ph img,.choix[href$=trek-toubkal] img{object-position:center 58%}
 #haut-atlas .dest-ph img{height:auto;object-position:center 58%}
-#trek-dades .voyage-ph img{object-position:right bottom}
-@media (min-width:901px){#trek-dades{grid-template-columns:1fr}#trek-dades .voyage-ph{min-height:0;aspect-ratio:16/9}}
+@media (min-width:901px){#trek-dades{display:block}#trek-dades .voyage-ph{float:left;width:min(50%,584px);min-height:0;aspect-ratio:3/2;margin:0 38px 26px 0;border-radius:0 0 24px 0}#trek-dades .voyage-in{display:block}#trek-dades h3{margin-top:12px}[dir=rtl] #trek-dades .voyage-ph{float:right;margin:0 0 26px 38px;border-radius:0 0 0 24px}#trek-dades .onglets{clear:both}#trek-dades .trek-faits{grid-template-columns:1fr}}
 #guide-doigts .voyage-ph img{object-position:center 62%}
 #guide-merzouga .voyage-ph img{object-position:68% center}
 .conseil h3{font-size:1.9rem}
@@ -1844,7 +1843,7 @@ html[data-theme] .page .appel .btn-ghost,.page .appel .btn-ghost{color:#fff}
   <div class="wrap">
     <div class="voyages">
       <article class="voyage" id="trek-dades">
-        <div class="voyage-ph"><img src="assets/doigts-de-singe-vallee-dades.jpg" alt="Les formations rocheuses des Doigts de Singe dans la vallée du Dadès" loading="lazy" width="1000" height="664" decoding="async" srcset="assets/doigts-de-singe-vallee-dades-640.jpg 640w, assets/doigts-de-singe-vallee-dades.jpg 1000w" sizes="(max-width: 900px) 120vw, 1100px"></div>
+        <div class="voyage-ph"><img src="assets/doigts-de-singe-kasbahs-dades.jpg" alt="Les formations rocheuses des Doigts de Singe dans la vallée du Dadès" loading="lazy" width="584" height="389" decoding="async"></div>
         <div class="voyage-in">
           <span class="tag">Notre vallée · Journée ou plusieurs jours</span>
           <h3>Vallée du Dadès &amp; Doigts de Singe</h3>
