@@ -470,4 +470,26 @@
     <image:image><image:loc>https://berbernomadtrekking.com/assets/diner-tafsut.jpg</image:loc></image:image>
     <image:image><image:loc>https://berbernomadtrekking.com/assets/tafsut-salon-cheminee-feu.jpg</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/treks/marrakech-merzouga-4-5-jours.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/treks/marrakech-merzouga-4-5-jours.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/treks/marrakech-merzouga-desert-tour.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/en/treks/marrakech-merzouga-desert-tour.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/galerie-dromadaires-dunes-desert-merzouga.jpg</image:loc></image:image>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/ait-ben-haddou.jpg</image:loc></image:image>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/galerie-clients-montee-rochers-dades.jpg</image:loc></image:image>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/bivouac-desert.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/treks/marrakech-merzouga-desert-tour.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/treks/marrakech-merzouga-4-5-jours.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/treks/marrakech-merzouga-desert-tour.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/en/treks/marrakech-merzouga-desert-tour.html"/>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/galerie-dromadaires-dunes-desert-merzouga.jpg</image:loc></image:image>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/ait-ben-haddou.jpg</image:loc></image:image>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/galerie-clients-montee-rochers-dades.jpg</image:loc></image:image>
+    <image:image><image:loc>https://berbernomadtrekking.com/assets/bivouac-desert.jpg</image:loc></image:image>
+  </url>
 </urlset>
