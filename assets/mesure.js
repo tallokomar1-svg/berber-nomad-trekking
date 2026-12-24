@@ -5,7 +5,7 @@
   "use strict";
   var ID = "G-J0F2PL7TX2"; /* identifiant de mesure Google, format G-XXXXXXXXXX */
   if (!/^G-[A-Z0-9]+$/.test(ID)) return;
-  var KEY = "bnt-mesure", MOIS6 = 182 * 864e5, charge = false, refus = false, bandeau, dernier = "";
+  var KEY = "bnt-mesure", MOIS6 = 182 * 864e5, charge = false, pret = false, attente = [], refus = false, bandeau, dernier = "";
   var T = {
     fr: ["Pouvons-nous mesurer l'audience du site avec Google Analytics ? Cela dépose des cookies et nous aide à améliorer le site. Vous pouvez changer d'avis à tout moment.", "Accepter", "Refuser", "Gérer les cookies"],
     en: ["May we measure visits with Google Analytics? This sets cookies and helps us improve the site. You can change your mind at any time.", "Accept", "Decline", "Cookie settings"],
@@ -29,25 +29,34 @@
   function envoyer(nom, p) {
     if (!actif()) return;
     p = p || {}; p.page_location = location.origin + page(); p.langue_site = langue();
-    gtag("event", nom, p);
+    if (pret) gtag("event", nom, p); else attente.push([nom, p]);
   }
   function vue() {
     var p = page(); if (!actif() || p === dernier) return;
     dernier = p; envoyer("page_view", { page_title: document.title });
   }
   function demarrer() {
-    refus = false; window["ga-disable-" + ID] = false;
+    refus = false; window["ga-disable-" + ID] = !pret;
     if (!charge) {
+      /* La balise Google envoie d'elle-même une page vue sans la rubrique (#/treks…) :
+         elle reste coupée pendant son chargement, puis seules nos mesures partent. */
       charge = true; window.dataLayer = window.dataLayer || [];
       gtag("js", new Date());
       gtag("config", ID, { send_page_view: false, allow_google_signals: false, allow_ad_personalization_signals: false, page_location: location.origin + page() });
       var s = document.createElement("script"); s.async = true;
+      s.onload = function () {
+        setTimeout(function () {
+          pret = true; if (refus) return;
+          window["ga-disable-" + ID] = false;
+          attente.splice(0).forEach(function (e) { gtag("event", e[0], e[1]); });
+        }, 600);
+      };
       s.src = "https://www.googletagmanager.com/gtag/js?id=" + ID; document.head.appendChild(s);
     }
     dernier = ""; vue();
   }
   function arreter() {
-    refus = true; window["ga-disable-" + ID] = true;
+    refus = true; attente = []; window["ga-disable-" + ID] = true;
     document.cookie.split(";").forEach(function (c) {
       var n = c.split("=")[0].trim(); if (!/^_ga/.test(n)) return;
       ["", ";domain=" + location.hostname, ";domain=." + location.hostname].forEach(function (d) {
