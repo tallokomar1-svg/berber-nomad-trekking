@@ -16,4 +16,29 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Dossiers sans page d'accueil (temporaire, en attendant de vraies pages)
 RewriteRule ^en/?$ https://berbernomadtrekking.com/?lang=en [L,R=302]
+RewriteRule ^treks/?$ https://berbernomadtrekking.com/#/treks [L,NE,R=302]
+RewriteRule ^en/treks/?$ https://berbernomadtrekking.com/?lang=en#/treks [L,NE,R=302]
 RewriteRule ^(en/)?destinations/?$ https://berbernomadtrekking.com/#/destinations [L,NE,R=302]
+
+# Photos : version WebP, plus légère, quand elle existe et que le navigateur la lit
+RewriteCond %{HTTP_ACCEPT} image/webp
+RewriteCond %{REQUEST_FILENAME} (.+)\.jpg$
+RewriteCond %1.webp -f
+RewriteRule ^(assets/.+)\.jpg$ $1.webp [T=image/webp,L]
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|webp)$">
+    Header merge Vary Accept
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Strict-Transport-Security "max-age=15552000"
+</IfModule>
+
+# Photos gardées 30 jours chez le visiteur (donner un nouveau nom à une photo changée)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+</IfModule>
