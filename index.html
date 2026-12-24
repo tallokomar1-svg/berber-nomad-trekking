@@ -1346,6 +1346,20 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
 .trek-faits dd{margin:3px 0 0;color:var(--ink);font-size:.95rem;line-height:1.4}
 .trek{scroll-margin-top:90px}
 .reviews .review{margin:0}
+.maison{background:var(--surface);border-top:1px solid var(--line)}
+.maison-in{display:grid;grid-template-columns:1.1fr 1fr;gap:54px;align-items:center}
+.maison-ph{position:relative;padding:0 0 60px}
+.maison-ph img{display:block;border-radius:24px;object-fit:cover}
+.maison-ph img:first-child{width:100%;height:auto;aspect-ratio:3/2}
+.maison-ph img:last-child{position:absolute;right:22px;bottom:0;width:42%;height:auto;aspect-ratio:4/3;border:6px solid var(--surface)}
+.maison h2{font-size:clamp(2rem,4.2vw,2.8rem);font-weight:600;margin-bottom:14px}
+.maison p:not(.kicker){color:var(--muted);font-size:1.05rem;margin:0 0 20px}
+.maison-note{display:inline-flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none}
+.maison-note b,.maison-note b+span{display:block}
+.maison-note b+span{color:var(--muted);font-size:.92rem}
+.maison-note:hover b{text-decoration:underline}
+.maison-score{background:var(--indigo);color:#fff;border-radius:14px 14px 14px 4px;padding:10px 14px;font-family:"Cormorant Garamond",Georgia,serif;font-size:1.9rem;font-weight:700;line-height:1}
+@media (max-width:860px){.maison-in{grid-template-columns:1fr;gap:26px}.maison-ph{padding-bottom:36px}}
 .foot-in{display:grid;grid-template-columns:1.6fr 1fr 1.25fr 1.35fr;gap:32px}
 @media (max-width:900px){.foot-in{grid-template-columns:1fr 1fr;gap:26px 20px}.foot-in>div:first-child,.foot-in>nav:last-child{grid-column:1/-1}}
 .fiche-in>p:first-child{margin-top:4px}
@@ -1498,6 +1512,25 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
   </div>
 </section>
 
+<section class="maison" aria-labelledby="maison-titre">
+  <div class="wrap maison-in">
+    <div class="maison-ph">
+      <img src="assets/galerie-petit-dejeuner-service-terrasse.jpg" srcset="assets/galerie-petit-dejeuner-service-terrasse-640.jpg 640w, assets/galerie-petit-dejeuner-service-terrasse.jpg 1008w" sizes="(max-width: 860px) 92vw, 600px" alt="Petit-déjeuner servi sur la terrasse de Tafsut Guesthouse, face aux montagnes du Dadès" loading="lazy" width="1008" height="694" decoding="async">
+      <img src="assets/tafsut-chambre-double-rouge-vue.jpg" srcset="assets/tafsut-chambre-double-rouge-vue-640.jpg 640w, assets/tafsut-chambre-double-rouge-vue.jpg 1024w" sizes="(max-width: 860px) 40vw, 260px" alt="Chambre double de Tafsut Guesthouse, couverture rouge et porte en arche" loading="lazy" width="1024" height="768" decoding="async">
+    </div>
+    <div>
+      <p class="kicker">Maison d'hôtes familiale</p>
+      <h2 id="maison-titre">Tafsut Guesthouse, dans les gorges du Dadès</h2>
+      <p>Notre maison d'hôtes familiale vous accueille <strong>au cœur des gorges du Dadès</strong>, au pied des Doigts de Singe. Terrasse panoramique face aux montagnes, restaurant familial, jardin et salon commun&nbsp;: le point de départ idéal de vos randonnées, et un lieu paisible où souffler autour d'un thé, avant comme après le trek.</p>
+      <a class="maison-note" href="https://www.booking.com/hotel/ma/restaurant-tafssut-guesthouse-stay-with-locals.fr.html" target="_blank" rel="noopener"><span class="maison-score">9,3</span><span><b>Fabuleux — Booking.com</b><span>479 avis voyageurs · Tamellalt 45150</span></span></a>
+      <div class="hero-btns" style="margin:24px 0 0">
+        <a class="btn btn-terra" href="#/guesthouse/chambres">Nos chambres</a>
+        <a class="btn btn-outline" href="#/guesthouse">Découvrir la guesthouse</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="avis" aria-labelledby="avis-accueil-titre">
   <div class="wrap">
     <div class="sec-head">
@@ -1522,56 +1555,6 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
         </figure>
     </div>
     <div class="hero-btns" style="margin:28px 0 0"><a class="btn btn-light" href="#/avis">Lire les avis</a></div>
-  </div>
-</section>
-
-<section class="tools" aria-labelledby="outils-titre">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="kicker">Préparer votre visite</p>
-      <h2 id="outils-titre">Tout pour arriver sereinement</h2>
-      <p>Météo de la vallée, Maps, change du dirham, appel direct&nbsp;: les outils pratiques pour préparer votre venue à Tamellalt, en toute simplicité.</p>
-    </div>
-    <div class="tools-grid">
-      <div class="tool">
-        <span class="tic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></span>
-        <h3>Météo à Boumalne Dadès</h3>
-        <p>Dans notre vallée d'altitude, les journées sont souvent ensoleillées et les nuits fraîches, surtout en hiver. Consultez les prévisions avant de boucler votre sac.</p>
-        <div class="foot"><a class="go" href="https://www.meteoblue.com/fr/meteo/semaine/boumalne-dades_maroc_2554322" target="_blank" rel="noopener">Voir les prévisions météo →</a></div>
-      </div>
-      <div class="tool">
-        <span class="tic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <h3>Maps</h3>
-        <p>Tafsut Guesthouse se trouve à Tamellalt, dans les gorges du Dadès, à 15 km de Boumalne Dadès. Retrouvez la carte, nos lieux de trek et les distances.</p>
-        <div class="foot"><a class="go" href="#/contact/carte">Ouvrir Maps →</a></div>
-      </div>
-      <div class="tool">
-        <span class="tic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h13M13 3l4 4-4 4M20 17H7M11 13l-4 4 4 4"/></svg></span>
-        <h3>Convertisseur dirham</h3>
-        <p>Estimez votre budget en dirhams marocains (MAD), la monnaie utilisée sur place pour les repas, les souks et les petits achats.</p>
-        <div class="conv-row">
-          <label class="sr-only" for="convAmount">Montant à convertir</label>
-          <input id="convAmount" type="number" min="0" step="any" inputmode="decimal" value="100">
-          <label class="sr-only" for="convFrom">Devise de départ</label>
-          <select id="convFrom">
-            <option value="EUR" selected>EUR €</option>
-            <option value="USD">USD $</option>
-          <option value="GBP">GBP £</option>
-          <option value="CAD">CAD $</option>
-          <option value="AUD">AUD $</option>
-            <option value="MAD">MAD</option>
-          </select>
-        </div>
-        <p class="conv-out" id="convOut" role="status" aria-live="polite"></p>
-        <p class="conv-note">Taux indicatifs approximatifs du 22 décembre 2026, pour estimer votre budget. Vérifiez le taux du jour avant de changer.</p>
-      </div>
-      <div class="tool">
-        <span class="tic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.5 2.9.7a2 2 0 0 1 1.6 1.9z"/></svg></span>
-        <h3>Appeler ou écrire</h3>
-        <p>Une question, une envie de trek, une chambre à réserver&nbsp;? Ilias vous répond personnellement, en français, anglais, espagnol ou arabe.</p>
-        <div class="foot"><a class="go" href="tel:+212698802587">Appeler le +212 698 802 587 →</a></div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -2657,6 +2640,7 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
       <div class="distance"><b>≈ 265 km · 3 h 25</b><span>de Merzouga à Tamellalt, par les gorges du Todra</span></div>
     </div>
     <p class="rooms-note">Distances et temps de route indicatifs, selon la circulation et les arrêts photo. Nous organisons vos transferts dans tout le Maroc&nbsp;: dites-nous d'où vous partez, nous nous occupons de la route.</p>
+    <p class="rooms-note">Dans notre vallée d'altitude, les journées sont souvent ensoleillées et les nuits fraîches, surtout en hiver. Consultez les prévisions avant de boucler votre sac.</p>
     <div class="carte-actions">
       <a class="btn btn-terra" id="itineraireBtn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tafsut%20Guesthouse%2C%20Tamellalt%2C%20Boumalne%20Dad%C3%A8s%2C%20Maroc" target="_blank" rel="noopener">Itinéraire vers Tafsut Guesthouse</a>
       <a class="btn btn-outline" href="tel:+212698802587">Appeler le +212 698 802 587</a>
