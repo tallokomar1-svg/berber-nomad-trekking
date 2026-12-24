@@ -3,7 +3,7 @@
    Aucun nom, message ou date saisi dans le formulaire n'est transmis. */
 (function () {
   "use strict";
-  var ID = ""; /* identifiant de mesure Google, format G-XXXXXXXXXX */
+  var ID = "G-J0F2PL7TX2"; /* identifiant de mesure Google, format G-XXXXXXXXXX */
   if (!/^G-[A-Z0-9]+$/.test(ID)) return;
   var KEY = "bnt-mesure", MOIS6 = 182 * 864e5, charge = false, refus = false, bandeau, dernier = "";
   var T = {
