@@ -62,7 +62,8 @@
 <link rel="alternate" hreflang="fr-ch" href="https://berbernomadtrekking.com/">
 <link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M8 82 L38 26 L54 54 L66 34 L92 82 Z' fill='%23a63d1c'/%3E%3Ccircle cx='76' cy='20' r='9' fill='%23c98a2d'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="assets/ait-ben-haddou.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-pattes-singe-poster-mobile.jpg" media="(max-width: 760px) and (orientation: portrait)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero-pattes-singe-poster-desktop.jpg" media="not all and (max-width: 760px) and (orientation: portrait)" fetchpriority="high">
 <link rel="dns-prefetch" href="https://wa.me">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1848,10 +1849,8 @@ html[data-theme] .page .appel .btn-ghost,.page .appel .btn-ghost{color:#fff}
 <main id="main">
 <div class="page active" data-page="accueil">
 <div class="hero" id="accueil">
-  <!-- Photo d'accueil : la même que dans l'exemple montré à Omar
-       (le ksar d'Aït Benhaddou et sa palmeraie), en plein écran.
-       Tout le reste du site reste la première version, sans changement. -->
-  <img class="bg" fetchpriority="high" src="assets/ait-ben-haddou.jpg" srcset="assets/ait-ben-haddou-640.jpg 640w, assets/ait-ben-haddou.jpg 1600w" sizes="100vw" alt="Le ksar d'Aït Benhaddou, village fortifié en terre au-dessus de la palmeraie, sous un ciel bleu" width="1600" height="1066" decoding="async">
+  <!-- Photo d'accueil : les Doigts de Singe au-dessus des jardins, choisie par le client (décembre 2026). Version verticale sur téléphone. -->
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="assets/hero-pattes-singe-poster-mobile.jpg" width="720" height="1280"><img class="bg" fetchpriority="high" src="assets/hero-pattes-singe-poster-desktop.jpg" alt="Les Doigts de Singe au-dessus des jardins de la vallée du Dadès, sous un ciel bleu" width="1920" height="1080" decoding="async"></picture>
   <div class="wrap hero-in">
     <h1>Le Maroc, à pied, avec ceux qui y vivent</h1>
     <p class="sub">Des sommets du Haut Atlas aux dunes de Merzouga, en passant par notre vallée du Dadès&nbsp;: Ilias et sa famille berbère vous ouvrent leurs sentiers, leur table et leur maison d'hôtes dans les gorges du Dadès, au pied des Doigts de Singe.</p>
