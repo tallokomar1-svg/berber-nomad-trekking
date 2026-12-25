@@ -1899,6 +1899,12 @@ html[data-theme] .page .appel .btn-ghost,.page .appel .btn-ghost{color:#fff}
 body.home-hero:not(.nav-solid):has(#bandeau-langue) .nav{top:48px}
 .voyage-lien{display:inline-block;padding:12px 0;font-weight:600}
 @media (max-width:480px){#bandeau-langue span{display:none}}
+/* Séparateur entre les grandes sections : losange berbère et deux filets */
+.page > section:has(+ section){position:relative;border-bottom:0;--sep:var(--terra);--sep-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 40'%3E%3Cpath d='M46 3 65 20 46 37 27 20Z' fill='none' stroke='%23a63d1c' stroke-width='2'/%3E%3Cpath d='M46 12 55 20 46 28 37 20Z' fill='%23c98a2d'/%3E%3Cpath d='M14 12 23 20 14 28 5 20ZM78 12 87 20 78 28 69 20Z' fill='%23a63d1c'/%3E%3C/svg%3E")}
+html .page > section + section,html[data-theme] .page > section + section{border-top:0}
+.page > section:has(+ section)::after{content:"";position:absolute;left:50%;bottom:24px;width:min(720px,86%);height:40px;transform:translateX(-50%);pointer-events:none;background:var(--sep-i) center/92px 40px no-repeat,linear-gradient(90deg,transparent,var(--sep)) left center/calc(50% - 66px) 1px no-repeat,linear-gradient(270deg,transparent,var(--sep)) right center/calc(50% - 66px) 1px no-repeat}
+.page > section.avis:has(+ section){--sep:#f0c9a8;--sep-i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 92 40'%3E%3Cpath d='M46 3 65 20 46 37 27 20Z' fill='none' stroke='%23f0c9a8' stroke-width='2'/%3E%3Cpath d='M46 12 55 20 46 28 37 20Z' fill='%23e8a33d'/%3E%3Cpath d='M14 12 23 20 14 28 5 20ZM78 12 87 20 78 28 69 20Z' fill='%23f0c9a8'/%3E%3C/svg%3E")}
+@media (max-width:760px){.page > section:has(+ section)::after{bottom:16px;height:32px;background-size:74px 32px,calc(50% - 52px) 1px,calc(50% - 52px) 1px}}
 </style>
 </head>
 <body class="home-hero">
