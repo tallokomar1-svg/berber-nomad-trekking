@@ -6,6 +6,10 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
+# Fichiers techniques et de sauvegarde : jamais lisibles depuis le web
+RewriteRule (^|/)\.(?!well-known/) - [F,L]
+RewriteRule \.(b64|bak|old|orig|save|swp|sql|log|ini|sh|md|lock|zip|tar|gz)$ - [F,NC,L]
+
 # Adresse unique : https://berbernomadtrekking.com (sans www)
 RewriteCond %{HTTP_HOST} ^www\.berbernomadtrekking\.com$ [NC]
 RewriteRule ^ https://berbernomadtrekking.com%{REQUEST_URI} [L,R=301]
@@ -37,7 +41,12 @@ RewriteRule ^(assets/.+)\.jpg$ $1.webp [T=image/webp,L]
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
-  Header always set Strict-Transport-Security "max-age=15552000"
+  Header always set Strict-Transport-Security "max-age=31536000"
+  # Seuls le site, Google Fonts, Google Analytics et Google Maps peuvent charger du contenu.
+  # Nouveau service externe (vidéo, réservation...) : ajouter son adresse ici.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; frame-src https://maps.google.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin-allow-popups"
 </IfModule>
 
 # Photos gardées 30 jours chez le visiteur (donner un nouveau nom à une photo changée)

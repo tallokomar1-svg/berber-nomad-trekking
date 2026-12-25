@@ -61,6 +61,9 @@ function champ($e, $n, $lignes = false) {
 function taille($s) { return preg_match_all('/./us', $s); }
 
 function recevoir() {
+    /* Le formulaire ne s'envoie que depuis le site lui-même. */
+    $origine = $_SERVER['HTTP_ORIGIN'] ?? '';
+    if ($origine !== '' && $origine !== SITE) json(403, ['erreur' => 'origine']);
     $e = json_decode(file_get_contents('php://input', false, null, 0, 20000), true);
     if (!is_array($e)) json(400, ['erreur' => 'format']);
     /* Robots : champ caché rempli ou envoi en moins de 4 secondes. */
