@@ -517,12 +517,6 @@ footer a{color:#f0c9a8}
 .intro-collage figure:hover img{transform:scale(1.03)}
 /* Accueil : quatre photos, une par idée du voyage */
 .intro-collage.quatre figure,.intro-collage.quatre figure:first-child{grid-column:auto;aspect-ratio:1/1.06}
-.intro-collage.quatre figcaption{position:absolute;inset:auto 0 0 0;margin:0;padding:38px 14px 12px;color:#fff;font-weight:600;font-size:1rem;line-height:1.25;text-align:start;background:linear-gradient(180deg,transparent,rgba(30,14,3,.82));pointer-events:none}
-@media (max-width:600px){
-  .intro-collage.quatre figure,.intro-collage.quatre figure:first-child{aspect-ratio:auto;background:var(--card)}
-  .intro-collage.quatre img{display:block;height:auto;aspect-ratio:1}
-  .intro-collage.quatre figcaption{position:static;padding:9px 11px 11px;background:none;color:var(--ink);font-size:.92rem}
-}
 /* Photos des cartes : adaptées au cadre qui les contient.
    Le cadre épouse le format réel des photos (3:2, comme presque
    toutes les images) : chaque photo le remplit bord à bord, sans
@@ -1987,19 +1981,15 @@ body.home-hero:not(.nav-solid):has(#bandeau-langue) .nav{top:48px}
     <div class="collage intro-collage quatre">
       <figure tabindex="0" role="button" aria-label="Agrandir la photo">
         <img src="assets/marche-champs-guide-famille.jpg" alt="Guide berbère, famille de voyageurs et mule sur un sentier au bord des champs, face aux montagnes" loading="lazy" width="1280" height="851" decoding="async" srcset="assets/marche-champs-guide-famille-640.jpg 640w, assets/marche-champs-guide-famille.jpg 1280w" sizes="(max-width: 860px) 46vw, 300px" style="object-position:76% center">
-        <figcaption>Marcher avec un guide d'ici</figcaption>
       </figure>
       <figure tabindex="0" role="button" aria-label="Agrandir la photo">
         <img src="assets/galerie-tente-nomade-pause-the.jpg" alt="Le thé devant une tente nomade" loading="lazy" width="1144" height="915" decoding="async" srcset="assets/galerie-tente-nomade-pause-the-640.jpg 640w, assets/galerie-tente-nomade-pause-the.jpg 1144w" sizes="(max-width: 860px) 46vw, 300px" style="object-position:60% center">
-        <figcaption>Boire le thé chez les nomades</figcaption>
       </figure>
       <figure tabindex="0" role="button" aria-label="Agrandir la photo">
         <img src="assets/caravane-contre-jour-erg-chebbi.jpg" alt="Caravane de dromadaires à contre-jour sur une dune de l'Erg Chebbi" loading="lazy" width="1280" height="803" decoding="async" srcset="assets/caravane-contre-jour-erg-chebbi-640.jpg 640w, assets/caravane-contre-jour-erg-chebbi.jpg 1280w" sizes="(max-width: 860px) 46vw, 300px" style="object-position:94% center">
-        <figcaption>Traverser les dunes du Sahara</figcaption>
       </figure>
       <figure tabindex="0" role="button" aria-label="Agrandir la photo">
         <img src="assets/galerie-petit-dejeuner-service-terrasse.jpg" alt="Le petit-déjeuner sur la terrasse" loading="lazy" width="1008" height="694" decoding="async" srcset="assets/galerie-petit-dejeuner-service-terrasse-640.jpg 640w, assets/galerie-petit-dejeuner-service-terrasse.jpg 1008w" sizes="(max-width: 860px) 46vw, 300px" style="object-position:26% center">
-        <figcaption>Être accueilli en famille</figcaption>
       </figure>
     </div>
   </div>
