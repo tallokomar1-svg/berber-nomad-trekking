@@ -5,11 +5,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://berbernomadtrekking.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://berbernomadtrekking.com/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://berbernomadtrekking.com/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://berbernomadtrekking.com/?lang=it"/>

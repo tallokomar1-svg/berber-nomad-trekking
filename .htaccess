@@ -19,10 +19,11 @@ RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Dossiers sans page d'accueil (temporaire, en attendant de vraies pages)
-RewriteRule ^en/?$ https://berbernomadtrekking.com/?lang=en [L,R=302]
-RewriteRule ^treks/?$ https://berbernomadtrekking.com/#/treks [L,NE,R=302]
-RewriteRule ^en/treks/?$ https://berbernomadtrekking.com/?lang=en#/treks [L,NE,R=302]
-RewriteRule ^(en/)?destinations/?$ https://berbernomadtrekking.com/#/destinations [L,NE,R=302]
+RewriteRule ^en/?$ https://berbernomadtrekking.com/ [L,R=302]
+RewriteRule ^treks/?$ https://berbernomadtrekking.com/?lang=fr#/treks [L,NE,R=302]
+RewriteRule ^en/treks/?$ https://berbernomadtrekking.com/#/treks [L,NE,R=302]
+RewriteRule ^destinations/?$ https://berbernomadtrekking.com/?lang=fr#/destinations [L,NE,R=302]
+RewriteRule ^en/destinations/?$ https://berbernomadtrekking.com/#/destinations [L,NE,R=302]
 
 # Trek du Toubkal remplacé par la traversée du Jebel Saghro
 RewriteRule ^treks/trek-toubkal-3-jours\.html$ https://berbernomadtrekking.com/treks/traversee-jebel-saghro-5-jours.html [L,R=301]
