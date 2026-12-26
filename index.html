@@ -1976,7 +1976,10 @@ body{font-size:16px!important;line-height:1.55}
 .page .mot-fort blockquote{font-size:clamp(1.45rem,2.4vw,2.1rem)!important;line-height:1.25!important}
 .page .choix b,.page .explorer-list b,.page .vers-dest b{font-size:1.25rem!important}
 .page section,section.page{padding-top:56px;padding-bottom:56px}
-.page section::after,section.page::after{display:none!important}
+/* Place pour le séparateur (losange berbère) entre deux grandes sections */
+.page > section:has(+ section){padding-bottom:92px!important}
+.page > section:has(+ section)::after{bottom:26px}
+@media (max-width:760px){.page > section:has(+ section){padding-bottom:76px!important}.page > section:has(+ section)::after{bottom:22px}}
 .page .sec-head{margin-bottom:26px!important}
 .page .hero-btns{padding-top:22px!important}
 .page .maison-ph{padding-bottom:0!important}
