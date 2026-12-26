@@ -20,6 +20,8 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # Dossiers sans page d'accueil (temporaire, en attendant de vraies pages)
 RewriteRule ^en/?$ https://berbernomadtrekking.com/ [L,R=302]
+RewriteRule ^(es|de|it)/?$ https://berbernomadtrekking.com/?lang=$1 [L,R=302]
+RewriteRule ^(es|de|it)/treks/?$ https://berbernomadtrekking.com/?lang=$1#/treks [L,NE,R=302]
 RewriteRule ^treks/?$ https://berbernomadtrekking.com/?lang=fr#/treks [L,NE,R=302]
 RewriteRule ^en/treks/?$ https://berbernomadtrekking.com/#/treks [L,NE,R=302]
 RewriteRule ^destinations/?$ https://berbernomadtrekking.com/?lang=fr#/destinations [L,NE,R=302]
@@ -55,4 +57,8 @@ RewriteRule ^(assets/.+)\.jpg$ $1.webp [T=image/webp,L]
   ExpiresActive On
   ExpiresByType image/jpeg "access plus 30 days"
   ExpiresByType image/webp "access plus 30 days"
+  # Fichiers de langue : adresse avec un numéro de version, gardés 30 jours
+  <FilesMatch "^(fr|es|de|it|ar)\.js$">
+    ExpiresDefault "access plus 30 days"
+  </FilesMatch>
 </IfModule>
