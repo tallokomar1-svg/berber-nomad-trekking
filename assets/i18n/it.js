@@ -1262,5 +1262,6 @@
 "Day 3: across the high plateau, the land of the nomads": "Giorno 3: attraverso l'altopiano, terra dei nomadi",
 "Day 4: down to Tizgui and the Todgha Gorges": "Giorno 4: discesa a Tizgui e alle gole del Todgha",
 "Sample 4-day itinerary; for 3 days, we start directly from Msemrir": "Esempio in 4 giorni; in 3 giorni partiamo direttamente da Msemrir",
-"Bring sandals for the river sections": "Portate dei sandali per i tratti nell'acqua"
+"Bring sandals for the river sections": "Portate dei sandali per i tratti nell'acqua",
+"Marrakech to the Sahara in 3 to 7 days": "Da Marrakech al deserto in 3-7 giorni"
 };

@@ -18,14 +18,10 @@ RewriteRule ^ https://berbernomadtrekking.com%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# Dossiers sans page d'accueil (temporaire, en attendant de vraies pages)
+# Accueils de langue : renvoi vers l'accueil dans la bonne langue
+DirectoryIndex index.html index.php
 RewriteRule ^en/?$ https://berbernomadtrekking.com/ [L,R=302]
 RewriteRule ^(es|de|it)/?$ https://berbernomadtrekking.com/?lang=$1 [L,R=302]
-RewriteRule ^(es|de|it)/treks/?$ https://berbernomadtrekking.com/?lang=$1#/treks [L,NE,R=302]
-RewriteRule ^treks/?$ https://berbernomadtrekking.com/?lang=fr#/treks [L,NE,R=302]
-RewriteRule ^en/treks/?$ https://berbernomadtrekking.com/#/treks [L,NE,R=302]
-RewriteRule ^destinations/?$ https://berbernomadtrekking.com/?lang=fr#/destinations [L,NE,R=302]
-RewriteRule ^en/destinations/?$ https://berbernomadtrekking.com/#/destinations [L,NE,R=302]
 
 # Trek du Toubkal remplacé par la traversée du Jebel Saghro
 RewriteRule ^treks/trek-toubkal-3-jours\.html$ https://berbernomadtrekking.com/treks/traversee-jebel-saghro-5-jours.html [L,R=301]
@@ -61,4 +57,9 @@ RewriteRule ^(assets/.+)\.jpg$ $1.webp [T=image/webp,L]
   <FilesMatch "^(fr|es|de|it|ar)\.js$">
     ExpiresDefault "access plus 30 days"
   </FilesMatch>
+</IfModule>
+
+# Textes compressés à l'envoi (pages, scripts, plan du site)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json text/xml application/xml image/svg+xml
 </IfModule>
