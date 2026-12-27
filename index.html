@@ -48,7 +48,7 @@
 <style>html.i18n-attente body{visibility:hidden}</style>
 <script>
 /* Autre langue que l'anglais demandée : son fichier est chargé tout de suite. */
-window.__bntV="827f6f5a";
+window.__bntV="b28dbeb4";
 (function(){var l=(location.search.match(/[?&]lang=(fr|es|de|it|ar)\b/)||[])[1];if(!l)return;
 var h=document.documentElement,s=document.createElement("script");h.classList.add("i18n-attente");h.lang=l;if(l==="ar")h.dir="rtl";
 setTimeout(function(){h.classList.remove("i18n-attente");},3000);
@@ -1180,6 +1180,21 @@ body.home-hero:not(.nav-solid) .lang-wrap select{background:rgba(24,12,2,.68);co
   [dir="rtl"] .nav-actions{margin-right:0}
 }
 
+/* Onglet « Événements » ajouté (27 déc.) : entre 901 et 1320 px, les onglets
+   ne tiennent plus sur une ligne ; ils passent sous le bouton Menu. */
+@media (min-width:901px) and (max-width:1320px){
+  .brand{font-size:1.24rem!important}
+  .brand small{display:block}
+  .menu-btn{display:inline-flex;order:2;margin-left:auto}
+  [dir="rtl"] .menu-btn{margin-left:0;margin-right:auto}
+  .nav-actions .nav-cta{padding:9px 14px!important;font-size:.9rem}
+  .lang-wrap select{max-width:134px;font-size:.9rem}
+  .nav-links{display:none;order:4}
+  .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;z-index:61;flex-direction:column;align-items:stretch;gap:2px;margin:0;background:var(--surface);border-bottom:var(--nav-border,3px double var(--terra));box-shadow:0 18px 34px rgba(62,36,16,.16);padding:12px 24px 16px}
+  .nav-links.open a:not(.nav-cta){display:block;padding:13px 12px;font-size:1rem;border-radius:10px}
+  .nav-links.open a.active{background:var(--sand)}
+}
+
 /* Destinations du sud-est marocain */
 .dest-index{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 44px;padding:0;list-style:none}
 .dest-index a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:.93rem}
@@ -2038,6 +2053,7 @@ body{font-size:16px!important;line-height:1.55}
       <a href="#/treks" data-nav="treks">Our treks</a>
       <a href="#/maroc" data-nav="maroc">Discover Morocco</a>
       <a href="#/guides" data-nav="guides">Guides</a>
+      <a href="/en/events.html" data-fr="/evenements.html">Events</a>
       <a href="#/guesthouse" data-nav="guesthouse" translate="no">Tafsut Guesthouse</a>
       <a href="#/galerie" data-nav="galerie">Gallery</a>
       <a href="#/avis" data-nav="avis">Reviews</a>
@@ -3552,6 +3568,7 @@ body{font-size:16px!important;line-height:1.55}
       <a href="#/destinations">Southeast destinations</a>
       <a href="#/guides">Travel guides</a>
       <a href="/en/blog/" data-fr="/blog/">Travel blog</a>
+      <a href="/en/events.html" data-fr="/evenements.html">Festivals and events</a>
       <a href="#/avis">Traveller reviews</a>
       <a href="#/contact">Contact &amp; booking</a>
     </nav>

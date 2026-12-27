@@ -1,4 +1,6 @@
 (window.__bntI18n=window.__bntI18n||{}).it={
+"Events": "Eventi",
+"Festivals and events": "Festival ed eventi",
 "Travel blog": "Blog di viaggio (in inglese)",
 "4.9": "4,9",
 "9.3": "9,3",

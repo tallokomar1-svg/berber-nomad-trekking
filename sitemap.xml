@@ -1235,4 +1235,24 @@
       <image:loc>https://berbernomadtrekking.com/assets/vallee-roses.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/en/events.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/events.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/evenements.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/en/events.html"/>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/vallee-roses.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://berbernomadtrekking.com/evenements.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berbernomadtrekking.com/en/events.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://berbernomadtrekking.com/evenements.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berbernomadtrekking.com/en/events.html"/>
+    <image:image>
+      <image:loc>https://berbernomadtrekking.com/assets/vallee-roses.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>

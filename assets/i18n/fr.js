@@ -1,4 +1,6 @@
 (window.__bntI18n=window.__bntI18n||{}).fr={
+"Events": "Événements",
+"Festivals and events": "Festivals et événements",
 "Travel blog": "Blog voyage",
 "Stay at Tafsut Guesthouse (room to be decided)": "Séjour à Tafsut Guesthouse (chambre à définir)",
 "Deluxe Double Room with Bath": "Chambre Double Deluxe avec Baignoire",

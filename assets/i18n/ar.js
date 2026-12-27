@@ -1,4 +1,6 @@
 (window.__bntI18n=window.__bntI18n||{}).ar={
+"Events": "الفعاليات",
+"Festivals and events": "المهرجانات والفعاليات",
 "Travel blog": "مدونة السفر (بالإنجليزية)",
 "4.9": "4,9",
 "9.3": "9,3",
