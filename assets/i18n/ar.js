@@ -1,4 +1,5 @@
 (window.__bntI18n=window.__bntI18n||{}).ar={
+"Berber village walks": "جولات في القرى الأمازيغية (بالإنجليزية)",
 "Events": "الفعاليات",
 "Festivals and events": "المهرجانات والفعاليات",
 "Travel blog": "مدونة السفر (بالإنجليزية)",

@@ -1,4 +1,5 @@
 (window.__bntI18n=window.__bntI18n||{}).it={
+"Berber village walks": "Passeggiate nei villaggi berberi (in inglese)",
 "Events": "Eventi",
 "Festivals and events": "Festival ed eventi",
 "Travel blog": "Blog di viaggio (in inglese)",
